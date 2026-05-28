@@ -36,4 +36,18 @@ export const PINS: Pin[] = [
     title: '新宿御苑',
     description: '都内最大級の国民公園。桜の名所',
   },
+  {
+    id: 'pin-006',
+    lat: 35.683352,
+    lng: 139.769782,
+    title: 'J:COM本社',
+    description: '千代田区丸の内 丸の内トラストタワーN',
+  },
+  {
+    id: 'pin-007',
+    lat: 35.628077,
+    lng: 139.776267,
+    title: 'トレードピアお台場',
+    description: '港区台場2-3-1',
+  },
 ]
